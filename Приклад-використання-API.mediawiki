@@ -1,4 +1,4 @@
-<nowiki>import requests
+ <nowiki>import requests
  <nowiki>
  <nowiki>city = "Los Angeles"
  <nowiki>state = "California"
