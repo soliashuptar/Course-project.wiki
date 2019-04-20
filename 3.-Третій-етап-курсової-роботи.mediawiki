@@ -31,5 +31,4 @@ Info ADT - абстрактний тип даних, що використову
 ==Приклад використання ADT==
 python модуль під назвою info_ADT.py
 ==Діаграма класу для реалізації абстрактного типу даних==
-
-[[File:Diagram ADT.png]]
+[[https://upload.wikimedia.org/wikipedia/commons/d/dc/Diagram_ADT.png]]
